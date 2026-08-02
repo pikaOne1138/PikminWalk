@@ -1,13 +1,13 @@
 # 常見問題
 
-## 哪裡可以下載？
+敏敏漫遊的最新下載、前置設定、啟動指南、功能說明與問題回報方式，請前往官方網站：
 
-請前往 [Releases](../../releases) 下載最新正式版本。
+## [敏敏漫遊飛行控制台](https://ooin1.life/pikmin-walk/)
 
-## 如何確認檔案完整性？
+快速入口：
 
-下載後，請使用 Release 內提供的 SHA-256 校驗值比對檔案。
+- [前置設定](https://ooin1.life/pikmin-walk/setup/)
+- [啟動指南](https://ooin1.life/pikmin-walk/guide/)
+- [問題回報](https://ooin1.life/pikmin-walk/feedback/)
 
-## 這個 repository 有原始碼嗎？
-
-沒有。本 repository 僅提供公開發行資訊、文件與下載項目。
+本 repository 僅提供公開發行資訊與 Release 檔案，不含原始碼。下載檔案後，請比對 Release 所提供的 SHA-256 校驗值；詳細安全說明請見 [SECURITY.md](SECURITY.md)。
